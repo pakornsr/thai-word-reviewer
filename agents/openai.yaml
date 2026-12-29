@@ -1,6 +1,6 @@
 interface:
-  display_name: "ผู้ช่วยตรวจภาษาไทยและจัดหน้า Word"
-  short_description: "ตรวจคำ สำนวนภาษาไทย จัดหน้าและตัดคำในเอกสาร Word"
-  default_prompt: "ใช้ $thai-word-reviewer ตรวจและแก้ภาษาไทยในไฟล์ Word ที่ระบุ รวมถึงการจัดหน้าและการตัดคำ พร้อมส่งคืนไฟล์ฉบับแก้ไขและสรุปผล"
+  display_name: "ผู้ช่วยพิสูจน์อักษร จัดหน้า และตัดคำไทย (Word & PowerPoint)"
+  short_description: "พิสูจน์อักษร จัดหน้า และตัดคำภาษาไทยไม่ให้คำผสมขาดหรือคำเชื่อมลอย สำหรับทั้ง Word (.docx) และ PowerPoint (.pptx) พร้อมดึงคลังคำศัพท์สดผ่าน Zero-RAM Multi-API"
+  default_prompt: "ใช้ $thai-word-reviewer ตรวจสอบ พิสูจน์อักษร จัดหน้า และแก้การตัดคำท้ายบรรทัดภาษาไทยในไฟล์ Word (.docx) หรือ PowerPoint (.pptx) ที่ระบุ พร้อมส่งคืนไฟล์ฉบับแก้ไขและสรุปผล"
 policy:
   allow_implicit_invocation: true
